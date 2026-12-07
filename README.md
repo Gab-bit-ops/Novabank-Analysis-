@@ -8,6 +8,11 @@ The project combines Power Query, MySQL, SQL and Power BI to demonstrate the com
 
 Rather than focusing solely on presenting figures, the analysis explores important business questions relating to branch revenue performance, customer segmentation, banking product performance, monthly revenue trends, transaction outcomes, customer satisfaction and the financial implications of fee waivers.
 
+Business Problem
+Management lacks sufficient visibility into the factors influencing branch performance, customer profitability, product adoption, and overall revenue growth.
+To identify the possible causes of these performance variations and recommend improvement opportunities, the Business Analyst must answer the following questions using the available data.
+
+
 Project Objectives
 
 The primary objectives of this project were to:
